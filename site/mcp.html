@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Is MCP? — Beginner AI Manual | Asdale Dynamics, LLC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>What Is MCP?</h1>
+<small>The Model Context Protocol, explained for beginners.</small>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="agents.html">What Are AI Agents?</a>
+<a href="mcp.html" class="current">What Is MCP?</a>
+<a href="connecting-tools.html">Connect Tools</a>
+<a href="starter-skills.html">Starter Skills</a>
+<a href="worksheet.html">Printable Worksheet</a>
+</nav>
+<main>
+<p class="credit small" style="margin-top:0;">Part of the Beginner AI Manual series from <strong>Asdale Dynamics, LLC</strong>. Credit: Asdale Dynamics, LLC — beginner-friendly AI education, books, and guides.</p>
+
+<h2>The problem MCP solves</h2>
+<p>Imagine you bought a great new power drill. It is powerful, well-made, and ready to work. But there is one problem: every company makes its own battery, its own charger, and its own drill bit size. To use the drill with your older tools, you need a pile of adapters, and half the time nothing fits.</p>
+<p>That is where AI was before MCP.</p>
+<p>AI models are powerful. They can write, summarize, and reason. But connecting an AI to your own tools — your calendar, your documents, your spreadsheet — used to mean writing custom code for every single connection. If you wanted your AI to read your Google Calendar, you wrote a Google Calendar connector. If you wanted it to read your Dropbox folder, you wrote a Dropbox connector. Every tool needed its own custom bridge, and the bridges rarely worked together.</p>
+<p><strong>MCP (Model Context Protocol)</strong> is the standard adapter. Think of it like USB. Before USB, every printer, keyboard, and mouse needed its own special port. USB created one plug that works everywhere. MCP does the same thing for AI: one standard way for an AI model to connect to tools, so you build the connection once and it works with many different AI programs.</p>
+<p>MCP stands for <strong>Model Context Protocol</strong>:</p>
+<ul>
+<li><strong>Model</strong> — the AI (the "brain").</li>
+<li><strong>Context</strong> — the information the AI needs to do its job (your files, your calendar, your notes).</li>
+<li><strong>Protocol</strong> — the shared language both sides speak so they understand each other.</li>
+</ul>
+
+<h2>A realistic example</h2>
+<p>Back to Jamie, the registered nurse. Jamie wants an AI assistant that can read the day's patient assignment and draft discharge instructions. Without MCP, Jamie's AI would need a custom plugin for the scheduling app, another custom plugin for the patient education library, and another for the notes folder. Each plugin is written by a different person, updates on a different schedule, and breaks in a different way.</p>
+<p>With MCP, the story changes:</p>
+<ol>
+<li>The scheduling app provides an <strong>MCP server</strong> — a small program that speaks MCP and knows how to read today's assignments.</li>
+<li>The patient education library provides another <strong>MCP server</strong> that knows how to find and format handouts.</li>
+<li>Jamie's AI program (the <strong>MCP client</strong>) connects to both servers using the same MCP language.</li>
+<li>The AI asks the scheduling server, "Who is being discharged today?" Then it asks the education server, "Give me wound-care handouts in plain language." Then it drafts the instructions.</li>
+</ol>
+<p>None of the three pieces needed custom code to talk to each other. They all speak MCP, so they just work.</p>
+
+<h2>The three pieces of MCP</h2>
+<p>To understand MCP, you only need to know three roles:</p>
+<table>
+<thead><tr><th>Role</th><th>What it is</th><th>Real-world analogy</th></tr></thead>
+<tbody>
+<tr><td>MCP Client</td><td>The AI program you use (for example, an AI desktop app or a code editor with AI built in)</td><td>The laptop</td></tr>
+<tr><td>MCP Server</td><td>A small program that exposes one tool or data source to the AI</td><td>The printer or hard drive</td></tr>
+<tr><td>MCP Protocol</td><td>The shared language they use to talk</td><td>The USB cable and port</td></tr>
+</tbody>
+</table>
+<p>The client asks questions. The server answers them. The protocol makes sure they understand each other.</p>
+
+<h2>What an MCP server actually does</h2>
+<p>An MCP server does not need to be complicated. At its simplest, an MCP server is a small program that says, "Here are the things I can do," and then does them when the AI asks.</p>
+<p>An MCP server can offer three kinds of things:</p>
+<ul>
+<li><strong>Resources</strong> — data the AI can read, like a file, a database row, or a webpage. Example: "Here is the contents of today's shift schedule."</li>
+<li><strong>Tools</strong> — actions the AI can take, like sending an email or saving a document. Example: "Save this draft to the patient-education folder."</li>
+<li><strong>Prompts</strong> — ready-made templates the AI can use. Example: "Here is a template for writing discharge instructions in plain language."</li>
+</ul>
+<p>The AI discovers what a server offers by asking it. The server replies with a list. The AI then uses only the things you have given it permission to use.</p>
+
+<h2>You do not need to code to use MCP</h2>
+<p>This is the part that surprises people. MCP was created by engineers, and a lot of the documentation is written for engineers. But <strong>using MCP does not require you to write code.</strong></p>
+<p>There are already AI desktop applications with built-in MCP support. You install the app, choose a server from a list (or paste in a server address), and toggle it on. The app handles the connection. You never see a configuration file unless you want to.</p>
+<p>Think of it like adding a new printer to your computer. Ten years ago you might have hunted for a driver disc. Today you click "Add Printer," and the computer finds it. MCP is heading in that direction for AI tools.</p>
+
+<h2>Local-first and MCP</h2>
+<p>MCP fits naturally with a local-first approach:</p>
+<ul>
+<li>An MCP server can run on your own computer, reading only your local files.</li>
+<li>Your data does not have to leave your machine for the AI to use it.</li>
+<li>You control which servers are connected, and you can disconnect any server at any time.</li>
+</ul>
+<p>If you are working with sensitive information — patient notes, financial records, unpublished manuscripts — you can run MCP servers locally and keep everything on your own hardware.</p>
+
+<h2>Safety and boundaries</h2>
+<p>MCP makes it easy for an AI to reach into your tools. That is powerful, and it means you should be deliberate:</p>
+<ul>
+<li><strong>Connect only what you need.</strong> If an agent only needs to read one folder, do not give it access to your whole computer.</li>
+<li><strong>Review before acting.</strong> Let the agent draft, but you click "send" or "save."</li>
+<li><strong>Keep secrets out.</strong> Never give an MCP server access to passwords, API keys, or identification numbers unless you fully trust it and understand what it does with them.</li>
+<li><strong>Healthcare data.</strong> If you are handling patient information, follow your employer's policies and applicable laws (such as HIPAA in the United States). This guide is educational only and is not legal or compliance advice.</li>
+</ul>
+
+<h2>What comes next</h2>
+<p>Now that you know what MCP is, the next step is seeing how to connect tools in practice. Read <a href="connecting-tools.html">Connect Tools</a> for a step-by-step, no-code walkthrough, then try <a href="starter-skills.html">Starter Skills</a>.</p>
+<div class="credit">Credit: Asdale Dynamics, LLC — beginner-friendly AI education, books, and guides.<br>
+Plain English, step by step, never condescending.</div>
+</main>
+</body>
+</html>

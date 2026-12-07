@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Starter Skills — Beginner AI Manual | Asdale Dynamics, LLC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Starter Skills</h1>
+<small>Your first AI agent projects.</small>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="agents.html">What Are AI Agents?</a>
+<a href="mcp.html">What Is MCP?</a>
+<a href="connecting-tools.html">Connect Tools</a>
+<a href="starter-skills.html" class="current">Starter Skills</a>
+<a href="worksheet.html">Printable Worksheet</a>
+</nav>
+<main>
+<p class="credit small" style="margin-top:0;">Part of the Beginner AI Manual series from <strong>Asdale Dynamics, LLC</strong>. Credit: Asdale Dynamics, LLC — beginner-friendly AI education, books, and guides.</p>
+
+<h2>How to use this chapter</h2>
+<p>Pick one skill. Do it once. Check the result. Then decide whether to try it again or move on. Each skill should take 15 to 30 minutes the first time. None of them require coding. None of them involve real patient data, real money, or real passwords.</p>
+<p>Print the worksheet at <a href="worksheet.html">the Printable Worksheet page</a> and use it to record what you try, what worked, and what you would change next time.</p>
+
+<h2>Skill 1: Summarize a practice document</h2>
+<p><strong>Goal:</strong> Teach your agent to read a file and write a short, plain-language summary.</p>
+<p><strong>What you need:</strong> Your Practice Folder, with one document in it (about 200 to 400 words). Make it something harmless, like a recipe, a short article you wrote, or a made-up set of after-visit instructions.</p>
+<p><strong>Steps:</strong></p>
+<ol>
+<li>Make sure your Practice Folder MCP server is connected and set to read-only.</li>
+<li>Open a new chat in your AI app.</li>
+<li>Paste this prompt:</li>
+</ol>
+<pre><code>You are connected to my Practice Folder. Read "practice-document.txt" and write a plain-language summary in 5 bullet points or fewer. Use short words. Explain it like you are talking to a friend. Do not change or delete the original file.</code></pre>
+<ol start="4">
+<li>Read the summary. Compare it to the original. Did the AI leave anything important out? Did it add anything that was not in the original?</li>
+<li>If the summary is good, save it to a new file called "practice-document-summary.txt" in your output folder (only if your app lets you review before saving).</li>
+</ol>
+<p><strong>What success looks like:</strong> The summary is shorter than the original, captures the main points, and uses simple language.</p>
+<p><strong>What to watch for:</strong> The AI might skip a detail you care about, or it might use a word that is too complicated. Revise your prompt — for example, "Include the temperature and cooking time" or "Use words a sixth-grader would understand."</p>
+
+<h2>Skill 2: Draft a follow-up message</h2>
+<p><strong>Goal:</strong> Teach your agent to turn rough notes into a polite message you can review and send.</p>
+<p><strong>What you need:</strong> A text file with rough notes. Example: "Call Mrs. Alvarez tomorrow about wound care, she has questions about the dressing change, phone 555-0100 (fake number)." Use fake names and fake phone numbers only.</p>
+<p><strong>Steps:</strong></p>
+<ol>
+<li>Put the notes file in your Practice Folder.</li>
+<li>Prompt your AI:</li>
+</ol>
+<pre><code>Read "follow-up-notes.txt" from my Practice Folder. Turn the notes into a short, polite voicemail script or email draft. Keep it friendly and plain. Use a made-up phone number, not a real one. Show me the draft before saving anything.</code></pre>
+<ol start="3">
+<li>Read the draft out loud. Does it sound like you? Is it respectful? Is any real personal information in it?</li>
+<li>If you like it, copy it into your actual phone or email manually. Do not let the AI send it for you.</li>
+</ol>
+<p><strong>What success looks like:</strong> A polite, short draft you would feel comfortable sending, with no real private data.</p>
+<p><strong>What to watch for:</strong> The AI might invent details (a wrong day, a wrong phone number). Always check names, dates, and numbers against your original notes.</p>
+
+<h2>Skill 3: Build a running follow-up list</h2>
+<p><strong>Goal:</strong> Teach your agent to scan several files and make one list of things to follow up on.</p>
+<p><strong>What you need:</strong> Three or four short text files in your Practice Folder, each containing a few "to do" items or questions.</p>
+<p><strong>Steps:</strong></p>
+<ol>
+<li>Prompt your AI:</li>
+</ol>
+<pre><code>You are connected to my Practice Folder. Read all .txt files in the folder. Find every item that sounds like a follow-up task or an unanswered question. Make one numbered list. For each item, say which file it came from. Do not change or delete any files.</code></pre>
+<ol start="2">
+<li>Review the list. Open each source file to confirm the AI did not miss anything or invent anything.</li>
+<li>Save the list to "follow-up-list.txt" in your output folder after you review it.</li>
+</ol>
+<p><strong>What success looks like:</strong> A single list that matches the items across your files, with each item traced back to its source.</p>
+<p><strong>What to watch for:</strong> The AI might merge two separate items into one, or miss an item buried in a long paragraph. Spot-check by reading each source file yourself.</p>
+
+<h2>Skill 4: Rewrite for a lower reading level</h2>
+<p><strong>Goal:</strong> Make health or instruction text easier to read — useful for patient education, always reviewed by a clinician.</p>
+<p><strong>What you need:</strong> A short piece of instructional text, such as made-up discharge instructions (no real patient data).</p>
+<p><strong>Steps:</strong></p>
+<ol>
+<li>Put the text in your Practice Folder.</li>
+<li>Prompt your AI:</li>
+</ol>
+<pre><code>Read "discharge-draft.txt" from my Practice Folder. Rewrite it at a sixth-grade reading level. Use short sentences. Avoid medical jargon, or explain any medical word you must use in plain language. Show me the rewrite before saving. This is for education only, not medical advice.</code></pre>
+<ol start="3">
+<li>Read the rewrite. If you are a clinician or work with patients, have a qualified colleague review it too.</li>
+<li>Save only after review.</li>
+</ol>
+<p><strong>What success looks like:</strong> The same instructions, but shorter, simpler, and easier to act on.</p>
+<p><strong>What to watch for:</strong> Simplifying can accidentally remove an important warning. Keep safety warnings intact, even if the words are longer.</p>
+
+<h2>A printable skill worksheet</h2>
+<p>Print the worksheet below (or copy it into a notebook). Fill in one row each time you try a skill.</p>
+<div class="worksheet">
+<button class="print" onclick="window.print()">Print this worksheet</button>
+<pre>
+================================================================================
+AI AGENT STARTER SKILLS WORKSHEET
+From the Beginner AI Manual, Asdale Dynamics, LLC
+================================================================================
+
+Date: _______________        Skill tried: __________________________________
+
+Which tool did I connect? (folder, notes, etc.)
+   ________________________________________________________________
+
+Permission level:  [ ] Read-only   [ ] Read and write   [ ] Not sure
+
+What did I ask the AI to do?
+   ________________________________________________________________
+   ________________________________________________________________
+
+Did I review the output before saving or using it?   [ ] Yes   [ ] No
+
+What worked well?
+   ________________________________________________________________
+   ________________________________________________________________
+
+What did the AI get wrong or miss?
+   ________________________________________________________________
+   ________________________________________________________________
+
+Would I try this again?   [ ] Yes   [ ] No   [ ] Maybe, with changes
+
+One thing I want to try next time:
+   ________________________________________________________________
+
+================================================================================
+SKILL LOG (fill one row per session)
+
+| Date | Skill | Tool used | Reviewed? (Y/N) | Went well? | Next step |
+|------|-------|-----------|-----------------|------------|-----------|
+|      |       |           |                 |            |           |
+|      |       |           |                 |            |           |
+|      |       |           |                 |            |           |
+|      |       |           |                 |            |           |
+|      |       |           |                 |            |           |
+
+================================================================================
+Remember: Agents draft. You decide. Never let an agent send email, write to a
+patient record, or handle money without your review. This guide is educational
+only and is not medical, legal, or financial advice.
+================================================================================
+</pre>
+</div>
+
+<h2>Your first week: a suggested plan</h2>
+<ul>
+<li><strong>Day 1:</strong> Set up your Practice Folder and connect it (read-only).</li>
+<li><strong>Day 2:</strong> Try Skill 1 (summarize a document).</li>
+<li><strong>Day 3:</strong> Try Skill 2 (draft a follow-up message).</li>
+<li><strong>Day 4:</strong> Try Skill 3 (build a follow-up list).</li>
+<li><strong>Day 5:</strong> Try Skill 4 (rewrite for lower reading level).</li>
+<li><strong>Weekend:</strong> Rest. Review your worksheet. Decide which skill felt most useful.</li>
+</ul>
+<p>If you miss a day, no problem. Pick up where you left off. The goal is not speed; it is confidence.</p>
+
+<h2>Where to go from here</h2>
+<p>Once these skills feel comfortable, you can:</p>
+<ul>
+<li>Connect a second folder for a different project.</li>
+<li>Try a calendar MCP server (read-only) to see your day's appointments.</li>
+<li>Build your own simple instructions for the AI: "You are my drafting assistant. You write plain-language summaries. You never send anything without asking me first."</li>
+<li>Read the other chapters in this manual: <a href="agents.html">what AI agents are</a>, <a href="mcp.html">what MCP is</a>, and <a href="connecting-tools.html">how to connect tools</a>.</li>
+</ul>
+<p>Keep going one step at a time. You are building a skill, not just running software.</p>
+<div class="credit">Credit: Asdale Dynamics, LLC — beginner-friendly AI education, books, and guides.<br>
+Plain English, step by step, never condescending.</div>
+</main>
+</body>
+</html>

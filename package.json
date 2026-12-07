@@ -1,0 +1,17 @@
+{
+  "name": "ai-agents-for-beginners-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual explaining AI agents and MCP: what they are, how to connect tools, and simple starter skills. By Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

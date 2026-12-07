@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Connect Tools — Beginner AI Manual | Asdale Dynamics, LLC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>How to Connect Tools</h1>
+<small>A step-by-step, no-code guide to MCP.</small>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="agents.html">What Are AI Agents?</a>
+<a href="mcp.html">What Is MCP?</a>
+<a href="connecting-tools.html" class="current">Connect Tools</a>
+<a href="starter-skills.html">Starter Skills</a>
+<a href="worksheet.html">Printable Worksheet</a>
+</nav>
+<main>
+<p class="credit small" style="margin-top:0;">Part of the Beginner AI Manual series from <strong>Asdale Dynamics, LLC</strong>. Credit: Asdale Dynamics, LLC — beginner-friendly AI education, books, and guides.</p>
+
+<h2>Before you begin: the mindset</h2>
+<p>You do not need to be a programmer to connect tools to an AI agent. You do need to be careful, patient, and willing to click through a few settings screens. Think of this like setting up a new app on your phone: there are permissions to review, accounts to connect, and a few toggles to flip.</p>
+<p>The golden rule for this entire section: <strong>start small.</strong> Connect one tool, try one task, and check the result before you connect anything else.</p>
+
+<h2>What you will need</h2>
+<ul>
+<li>A computer (Windows, Mac, or Linux).</li>
+<li>An AI desktop application that supports MCP. This guide does not require any specific brand, but you should pick one that explicitly says "MCP" or "Model Context Protocol" in its settings.</li>
+<li>One tool to connect, to start with. A folder on your computer is the best choice for your first experiment because it is private, local, and easy to understand.</li>
+<li>About 20 minutes and a willingness to read each dialog box before clicking "Allow."</li>
+</ul>
+
+<h2>Step 1: Pick your first tool</h2>
+<p>For your first MCP connection, choose a single folder on your computer. Put a few practice files in it — things that are not private and not important. Good examples:</p>
+<ul>
+<li>A few draft emails you have already sent.</li>
+<li>A short reading list.</li>
+<li>Some sample patient-education handouts (made-up patient names, no real data).</li>
+</ul>
+<p>Why a folder? Because a folder is read-only by default in most MCP setups. The agent can look at your files, but it cannot delete your calendar events or send emails by accident. It is the safest place to learn.</p>
+<p>Create the folder now, somewhere easy to find. For example:</p>
+<pre><code>Documents/AI-Practice/family-recipes</code></pre>
+<p>Put three or four text files inside. Each file can contain a recipe, a short note, or a practice draft. Do not put real patient names, real financial account numbers, or passwords in this folder.</p>
+
+<h2>Step 2: Install an MCP-capable AI app</h2>
+<p>Download and install an AI desktop application that supports MCP. When you open it, look for a settings or preferences screen with a section labeled something like:</p>
+<ul>
+<li>"MCP Servers"</li>
+<li>"Model Context Protocol"</li>
+<li>"Tools"</li>
+<li>"Connectors"</li>
+</ul>
+<p>If you cannot find an MCP section, the app may not support MCP yet. Look for an app that advertises MCP support explicitly. Many open-source AI desktop clients now include it.</p>
+<p>You do not need to pay for anything to try this. Several capable MCP clients are free to download and use.</p>
+
+<h2>Step 3: Add a local MCP server</h2>
+<p>An MCP server is the small program that bridges your AI app and your folder. For a local folder, you will typically add a "filesystem" MCP server and point it at your practice folder.</p>
+<p>In your AI app's MCP settings:</p>
+<ol>
+<li>Click <strong>"Add server," "New server,"</strong> or <strong>"Connect tool."</strong></li>
+<li>Choose <strong>"Filesystem"</strong> or <strong>"Local folder"</strong> as the server type.</li>
+<li>Give it a name you will remember, like "Practice Folder."</li>
+<li>Enter the path to your folder (for example, <code>/Users/you/Documents/AI-Practice/family-recipes</code> or <code>C:\Users\you\Documents\AI-Practice\family-recipes</code>).</li>
+<li>Choose the permission level. For your first experiment, choose <strong>Read-only</strong> if the app offers it. This means the AI can read your files but cannot change or delete them.</li>
+<li>Click <strong>Add</strong>, <strong>Save</strong>, or <strong>Connect.</strong></li>
+</ol>
+<p>The app may show a status light or a message like "Connected" or "Active." If it says "Error" or "Disconnected," double-check the folder path and make sure the folder exists.</p>
+
+<h2>Step 4: Give the agent a job</h2>
+<p>Now that the tool is connected, tell the AI what to do with it. Open a new chat in your AI app and try a prompt like this:</p>
+<pre><code>You are connected to my "Practice Folder" MCP server. Please read the files in that folder and tell me what recipes or notes are inside. Do not change or delete anything. Just list what you find.</code></pre>
+<p>Read the AI's response carefully. Did it list the right files? Did it summarize them accurately? Did it try to do anything you did not ask for?</p>
+<p>If the answer looks good, you have successfully connected your first tool. If it looks wrong, or the AI says it cannot access the folder, check the server settings and try again.</p>
+
+<h2>Step 5: Try one action (with your review)</h2>
+<p>Once the AI can read your folder, try one small action. For example:</p>
+<pre><code>Please read "chocolate-chip-recipe.txt" from my Practice Folder and rewrite it in a friendly, short style. Show me the result before saving anything.</code></pre>
+<p>The AI should show you the rewritten recipe and ask if you want to save it. <strong>Do not let it save automatically yet.</strong> Read the result, make sure it is correct, and only then approve the save (if your app supports one-click saves).</p>
+<p>This "draft first, you approve" pattern is the safest way to work with agents. Never let an agent send email, write to a patient record, or move files until you have reviewed its work several times.</p>
+
+<h2>Step 6: Connect a second tool (optional)</h2>
+<p>When you are comfortable with one folder, you can add a second tool. Good second choices:</p>
+<ul>
+<li>Another local folder for a different project.</li>
+<li>A notes app that supports MCP.</li>
+<li>A calendar MCP server (read-only at first).</li>
+</ul>
+<p>Add one tool at a time. Test it. Review the results. Then decide whether to add more.</p>
+
+<h2>What a good setup looks like</h2>
+<p>Here is a simple, safe setup for a beginner:</p>
+<table>
+<thead><tr><th>Tool</th><th>Permission</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td>Practice folder (local)</td><td>Read-only</td><td>AI reads and summarizes practice files</td></tr>
+<tr><td>Output folder (local)</td><td>Write-only, one subfolder</td><td>AI saves drafts here for your review</td></tr>
+<tr><td>Calendar</td><td>Read-only, view only</td><td>AI shows you today's appointments, does not edit them</td></tr>
+</tbody>
+</table>
+<p>Notice what is <strong>not</strong> on this list: real patient records, banking, email sending, password managers, or anything public-facing. Add those only after you have months of comfortable experience, and only if your work truly requires it.</p>
+
+<h2>Troubleshooting</h2>
+<table>
+<thead><tr><th>Problem</th><th>Likely cause</th><th>What to try</th></tr></thead>
+<tbody>
+<tr><td>"Server not found" or "Connection failed"</td><td>Wrong folder path or server not running</td><td>Double-check the folder path; restart the AI app</td></tr>
+<tr><td>AI says it cannot see any files</td><td>Permission set to "none" or wrong folder</td><td>Change permission to read-only and point at the correct folder</td></tr>
+<tr><td>AI tries to edit or delete files</td><td>Write permission enabled by mistake</td><td>Switch the server to read-only</td></tr>
+<tr><td>AI makes up file names</td><td>Hallucination; AI is guessing</td><td>Be more specific in your prompt; ask it to list files first</td></tr>
+<tr><td>App crashes when connecting</td><td>Server incompatible with app version</td><td>Update the app; try a different MCP server</td></tr>
+</tbody>
+</table>
+<p>If an error message mentions code, JSON, or a terminal command, you can usually ignore it and use the app's visual settings instead. You should not have to edit configuration files to get started.</p>
+
+<h2>Safety checklist before you connect anything new</h2>
+<p>Before you connect any MCP server, answer these questions:</p>
+<ul>
+<li>[ ] Do I know what data this server can see?</li>
+<li>[ ] Is the data sensitive (patient names, account numbers, passwords)?</li>
+<li>[ ] Have I set the permission to the minimum I need (read-only is best to start)?</li>
+<li>[ ] Will I review the AI's work before it saves or sends anything?</li>
+<li>[ ] Do I know how to disconnect this server if I change my mind?</li>
+</ul>
+<p>If you cannot answer "yes" to all five, pause and learn more before connecting.</p>
+
+<h2>What comes next</h2>
+<p>You now know how to connect tools to an AI agent without writing code. The next step is to put that into practice with starter skills — small, concrete tasks you can try this afternoon. There is also a printable skill worksheet to help you track what you try and what you learn.</p>
+<p>Continue to <a href="starter-skills.html">Starter Skills</a>.</p>
+<div class="credit">Credit: Asdale Dynamics, LLC — beginner-friendly AI education, books, and guides.<br>
+Plain English, step by step, never condescending.</div>
+</main>
+</body>
+</html>
