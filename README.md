@@ -2,21 +2,25 @@
 
 A plain-English, step-by-step guide to AI agents and the Model Context Protocol (MCP). No coding required.
 
+Written "like a friend would": clear, warm, and never condescending.
+
 Credit: **Asdale Dynamics, LLC** — beginner-friendly AI education, books, and guides.
 
 ---
 
 ## What this is
 
-This manual teaches beginners what AI agents are, what MCP is, and how to connect AI to your own tools — without writing code. It is written for people who want practical AI help explained "like a friend would": plain English, step by step, never condescending.
+This manual teaches beginners what AI agents are, what MCP is, and how to connect AI to your own tools — without writing code.
 
-It includes:
+It's for anyone who has ever pasted a prompt into an AI chat and hoped for the best, or who has assumed AI agents are "too technical" to bother with. You don't need to be a programmer. You just need to be curious, careful, and willing to try one small thing at a time.
+
+Inside:
 
 - `docs/` — four beginner-friendly markdown guides (what agents are, what MCP is, how to connect tools, starter skills).
 - `site/` — a static HTML version of the same guide, including a printable skill worksheet.
 - `test/` — automated tests you can run offline with `npm test`.
 
-This project is published by **Asdale Dynamics, LLC** (Indiana, formed Oct 2026), founded by Dylan Asdale, a registered nurse turned AI author. It is part of the LLC's beginner-friendly AI education line.
+This project is published by **Asdale Dynamics, LLC** (Indiana, formed Oct 2026), founded by Dylan Asdale, a registered nurse turned AI author. Dylan's book *The Massive AI Manual* and hub site dylanasdale.github.io explain AI "like a friend would": plain English, step by step, never condescending. This manual is part of the LLC's beginner-friendly AI education line.
 
 ---
 
@@ -54,13 +58,16 @@ npx serve .
 ## What's inside
 
 ### docs/
+
 - `01-what-are-ai-agents.md` — What AI agents are, how they differ from chatbots, and what they are good (and not good) for.
 - `02-what-is-mcp.md` — The Model Context Protocol: the "USB port for AI tools," explained without jargon.
 - `03-connecting-tools.md` — A no-code, step-by-step guide to connecting an agent to your files.
 - `04-starter-skills.md` — Four small projects to try this afternoon, plus a printable skill worksheet.
 
 ### site/
+
 A self-contained static HTML version of the same guide:
+
 - `index.html` — Home and overview
 - `agents.html` — What Are AI Agents?
 - `mcp.html` — What Is MCP?
@@ -70,6 +77,7 @@ A self-contained static HTML version of the same guide:
 - `style.css` — Shared stylesheet
 
 ### test/
+
 - `site.test.js` — Automated tests (run with `npm test`) that verify files exist, internal links work, the LICENSE copyright is correct, and there is no filler or incomplete content.
 
 ---
